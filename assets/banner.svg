@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" height="300">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="50%" stop-color="#312e81"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="16" fill="url(#bg)"/>
+  <circle cx="1060" cy="75" r="135" fill="#818cf8" opacity="0.1"/>
+  <circle cx="1120" cy="235" r="95" fill="#38bdf8" opacity="0.1"/>
+  <rect x="64" y="68" width="8" height="164" rx="4" fill="url(#accent)"/>
+  <text x="96" y="132" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="42" font-weight="800" fill="#ffffff">Supermarket Sales Analysis Dashboard</text>
+  <text x="96" y="178" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="22" font-weight="400" fill="#e0e7ff">Branch Performance • Product Line Revenue • Customer &amp; Payment Insights</text>
+  <rect x="96" y="206" width="160" height="32" rx="16" fill="#312e81" stroke="#818cf8" stroke-width="1"/>
+  <text x="176" y="227" font-family="system-ui,-apple-system,sans-serif" font-size="14" font-weight="600" fill="#c7d2fe" text-anchor="middle">Power BI &amp; Excel</text>
+  <rect x="272" y="206" width="170" height="32" rx="16" fill="#312e81" stroke="#818cf8" stroke-width="1"/>
+  <text x="357" y="227" font-family="system-ui,-apple-system,sans-serif" font-size="14" font-weight="600" fill="#c7d2fe" text-anchor="middle">Interactive Web</text>
+  <rect x="458" y="206" width="170" height="32" rx="16" fill="#312e81" stroke="#818cf8" stroke-width="1"/>
+  <text x="543" y="227" font-family="system-ui,-apple-system,sans-serif" font-size="14" font-weight="600" fill="#c7d2fe" text-anchor="middle">Punith2412</text>
+</svg>
